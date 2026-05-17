@@ -1,0 +1,17 @@
+/vendor/
+/node_modules/
+/.env
+/storage/*.key
+/storage/logs/*
+/storage/framework/views/*
+/storage/framework/sessions/*
+/storage/framework/cache/data/*
+/bootstrap/cache/*
+/database/database.sqlite
+/php82/
+/php82.zip
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

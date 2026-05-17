@@ -1,0 +1,8 @@
+{
+    "name": "laravel-app",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "echo 'No JS build required — using Tailwind CDN'"
+    }
+}
